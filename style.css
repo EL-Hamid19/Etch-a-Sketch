@@ -27,7 +27,7 @@ body {
     border: 1px solid turquoise;
     padding: 8px 24px;
 }
-/* 
+
 #sqr {
     border: 1px solid #000;
 }
@@ -35,4 +35,4 @@ body {
 #sqr:hover {
     background-color: #000;
     transition: 0.25s ease-in-out;
-} */
+}
