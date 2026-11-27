@@ -15,9 +15,6 @@ function createGrid(number) {
             let blueRandom = Math.floor(Math.random() * 255);
             square.setAttribute("style", `background-color: rgb(${redRandom},${greenRandom},${blueRandom});transition: ease-in-out;`);
         });
-        square.addEventListener('mouseleave', () => {
-            square.setAttribute("style", `background: #fff;transition: ${number}s;`);
-        });
     };
 }
 
