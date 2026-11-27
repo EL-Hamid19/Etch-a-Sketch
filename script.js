@@ -2,17 +2,17 @@ const container = document.querySelector(".container");
 const btn = document.querySelector(".numSquares");
 let number = 16;
 
-// function createGrid(number) {
-//     container.setAttribute("style", `display: grid;width: 800px;height: 800px;grid-template-columns: repeat(${number}, 1fr);grid-template-rows: repeat(${number}, 1fr);`);
-//     for (let i = 0; i < number*number; i++) {
-//         let square = document.createElement("div");
-//         square.classList.add(`square_${i}`);
-//         square.setAttribute("id", "sqr");
-//         container.appendChild(square);
-//     };
-// }
+function createGrid(number) {
+    container.setAttribute("style", `display: grid;width: 800px;height: 800px;grid-template-columns: repeat(${number}, 1fr);grid-template-rows: repeat(${number}, 1fr);`);
+    for (let i = 0; i < number*number; i++) {
+        let square = document.createElement("div");
+        square.classList.add(`square_${i}`);
+        square.setAttribute("id", "sqr");
+        container.appendChild(square);
+    };
+}
 
-// createGrid(number);
+createGrid(number);
 
 // btn.addEventListener('click', () => {
 //     let newNum = +prompt("give a new number of square to like (16 means 16x16): ");
