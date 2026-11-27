@@ -31,8 +31,3 @@ body {
 #sqr {
     border: 1px solid #000;
 }
-
-#sqr:hover {
-    background-color: #000;
-    transition: 0.25s ease-in-out;
-}
