@@ -14,21 +14,21 @@ function createGrid(number) {
 
 createGrid(number);
 
-// btn.addEventListener('click', () => {
-//     let newNum = +prompt("give a new number of square to like (16 means 16x16): ");
-//     if (typeof(newNum) != "number" || !Number.isInteger(newNum)) {
-//         alert("do not give a string or float values")
-//         return;
-//     }
-//     if (newNum == 0) {
-//         container.replaceChildren();
-//         return;
-//     }
-//     if (newNum > 100 || newNum < 0) {
-//         alert("give a number bigger than 0 and less than a 100 pls ^_^");
-//         return;
-//     }
-//     container.replaceChildren();
+btn.addEventListener('click', () => {
+    let newNum = +prompt("give a new number of square to like (16 means 16x16): ");
+    if (typeof(newNum) != "number" || !Number.isInteger(newNum)) {
+        alert("do not give a string or float values")
+        return;
+    }
+    if (newNum == 0) {
+        container.replaceChildren();
+        return;
+    }
+    if (newNum > 100 || newNum < 0) {
+        alert("give a number bigger than 0 and less than a 100 pls ^_^");
+        return;
+    }
+    container.replaceChildren();
 
-//     createGrid(newNum);
-// })
+    createGrid(newNum);
+})
